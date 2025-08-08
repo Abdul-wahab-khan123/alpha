@@ -1,0 +1,113 @@
+.coaching-sec {
+    background-image: url('../images/coaching/collage.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    height: 70vh;
+}
+.coaching-sec .head{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0px 0px 0px 101px;
+}
+.coaching-sec .head h2{
+    color: #fff;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.hire{
+    padding: 80px 50px 80px;
+    overflow: hidden;
+}
+.hire ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hire ul li h3{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 38px;
+}
+.book-btn{
+    background: var(--title-color);
+    color: #fff;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    transition: all .3s ease-in-out;
+}
+
+.details-sec{
+    padding: 0px 40px 50px;
+}
+.details-sec .detail-box{
+    display: flex;
+    align-items: self-start;
+    justify-content: flex-start;
+    gap: 25px;
+    background: #C9CCD3;
+    background-image: linear-gradient(-180deg, rgba(255,255,255,0.50) 0%, rgba(0,0,0,0.50) 100%);
+    background-blend-mode: lighten;
+    margin: 0px 0px 30px;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1.5px solid #fff;
+    transition: all .3s ease-in-out;
+    position: relative;
+}
+.details-sec .detail-box:hover{
+    transform: scale(1.1);
+    border: 1.5px solid #000;
+}
+.details-sec .detail-box .main-img img{
+    max-width: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.details-sec .detail-box .content h3{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 30px;
+    margin: 0px 0px 10px;
+    text-transform: uppercase;
+}
+.details-sec .detail-box .content p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #000;
+    line-height: 26px;
+}
+.details-sec .detail-box .content a{
+    background: var(--title-color);
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 20px;
+    position: absolute;
+    bottom: 11%;
+}
+.coaching-sec .head a.btn.btn-spot {
+    background: var(--title-color);
+    color: #ffffff;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    border-radius: 0;
+    border: 1px solid #fff;
+}
+.book-btn:hover,
+.details-sec .detail-box .content a:hover,
+.coaching-sec .head a.btn.btn-spot:hover {
+    background: var(--secondary-color);
+    color: #ffffff;
+}

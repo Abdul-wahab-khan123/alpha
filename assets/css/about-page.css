@@ -1,0 +1,130 @@
+/* Background image CSS utility classes */
+
+/* Basic background image */
+.about-sec {
+    background-image: url('../images/about/about-banner.jpg'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+}
+.our-Putnam{
+    padding: 80px 50px 0px;
+    overflow: hidden;
+}
+.our-Putnam .content{
+    text-align: center;
+}
+.our-Putnam .content p{
+    font-weight: 400;
+    margin: 0px 0px 15px;
+    text-align: justify;
+}
+.our-Putnam .content h2{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 37px;
+}
+.our-Putnam .content h2 span{
+    display: block;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 300;
+    color: #000;
+}
+
+.our-founders{
+    text-align: center;
+    padding: 80px 50px 0px;
+}
+.our-founders .content .michael{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 16%;
+}
+.our-founders .content .michael .box-01 .main-img{
+    margin: 0px 0px 20px;
+}
+.our-founders .content .michael .box-01 .main-img img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+.our-founders .content h2{
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0px 0px 30px;
+    text-transform: uppercase;
+}
+.our-founders .content h3{
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 36px;
+    margin: 0px 0px 10px;
+    text-transform: capitalize;
+}
+.our-founders .content p{
+    margin: 0px 0px 25px;
+    text-align: justify;
+}
+.our-founders .content h5{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 34px;
+}
+.our-founders .content h5 span{
+    display: block;
+    text-align: center;
+    font-size: 17px;
+    font-weight: 300;
+    color: #000;
+}
+
+.form-sec{
+    padding: 80px 50px 30px;
+}
+.form-sec h2{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 0px 0px 30px;
+}
+.form-sec .form-box .main-box{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 0px 0px 40px;
+}
+.form-sec .form-box .group-input label{
+    color: var(--title-color);
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0px 0px 5px;
+}
+.form-sec .form-box .group-input label span{
+    color: var(--secondary-color);
+    font-size: 18px;
+}
+.form-sec .form-box .group-input .input-box{
+    height: 50px;
+    border: 1.5px solid #000;
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+.form-sec .form-box .btn-form{
+    text-align: center;
+}
+.form-sec .form-box .btn-form .submit-btn{
+    text-align: center;
+    background: var(--title-color);
+    color: #fff;
+    font-size: 18px;
+    padding: 7px 30px;
+}
+.our-founders .content .text-box {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 19%;
+    margin-bottom: 12%;
+}
